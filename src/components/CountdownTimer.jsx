@@ -31,10 +31,10 @@ export default function CountdownTimer() {
   }, []);
 
   return (
-    <section className="exam-timer-card" aria-label="Таймер до экзамена">
-      <div className="exam-timer-top">
-        <span className="exam-timer-label">
-          <span className="pulse-dot" aria-hidden="true" />
+    <div className="exam-timer" aria-label="Таймер до экзамена">
+      <div className="exam-timer-head">
+        <span className="exam-timer-kicker">
+          <span className="hero-dot" aria-hidden="true" />
           ДО ЭКЗАМЕНА
         </span>
         <span className="exam-timer-date">30.12.2026 · 09:50</span>
@@ -44,27 +44,24 @@ export default function CountdownTimer() {
         <div className="exam-timer-expired">Экзамен начался! Удачи!</div>
       ) : (
         <div className="exam-timer-grid">
-          <div className="timer-cell">
-            <span className="timer-value">{pad2(time.days)}</span>
-            <span className="timer-unit">дн</span>
+          <div className="timer-box">
+            <span className="timer-num">{pad2(time.days)}</span>
+            <span className="timer-lbl">дней</span>
           </div>
-          <span className="timer-sep">:</span>
-          <div className="timer-cell">
-            <span className="timer-value">{pad2(time.hours)}</span>
-            <span className="timer-unit">час</span>
+          <div className="timer-box">
+            <span className="timer-num">{pad2(time.hours)}</span>
+            <span className="timer-lbl">часов</span>
           </div>
-          <span className="timer-sep">:</span>
-          <div className="timer-cell">
-            <span className="timer-value">{pad2(time.minutes)}</span>
-            <span className="timer-unit">мин</span>
+          <div className="timer-box">
+            <span className="timer-num">{pad2(time.minutes)}</span>
+            <span className="timer-lbl">минут</span>
           </div>
-          <span className="timer-sep">:</span>
-          <div className="timer-cell">
-            <span className="timer-value timer-value--accent">{pad2(time.seconds)}</span>
-            <span className="timer-unit">сек</span>
+          <div className="timer-box timer-box--sec">
+            <span className="timer-num">{pad2(time.seconds)}</span>
+            <span className="timer-lbl">секунд</span>
           </div>
         </div>
       )}
-    </section>
+    </div>
   );
 }

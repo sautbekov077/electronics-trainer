@@ -1,14 +1,14 @@
 {
   "name": "Электроника и схемотехника — Тренажёр",
   "short_name": "Электроника",
-  "description": "Тренажёр для подготовки к экзамену по дисциплине «Электроника и схемотехника»",
+  "description": "Тренажёр для подготовки к экзамену по дисциплине «Электроника и схемотехника» с подробными объяснениями ответов",
   "lang": "ru",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#0a0f1c",
-  "theme_color": "#0a0f1c",
+  "background_color": "#faf6f6",
+  "theme_color": "#a3162e",
   "categories": ["education"],
   "icons": [
     {
